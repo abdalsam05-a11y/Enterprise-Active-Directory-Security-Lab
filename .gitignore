@@ -1,0 +1,6 @@
+﻿*.vdi
+*.vbox
+*.vmdk
+*.iso
+*.key
+*.pem
